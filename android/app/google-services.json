@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "957389757561",
+    "project_id": "ricki-coins-market-asel",
+    "storage_bucket": "ricki-coins-market-asel.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:957389757561:android:863de93e49b10b2a9c08a8",
+        "android_client_info": {
+          "package_name": "com.example.ricki_coins_market_asel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWzL1snTvgF7Do9PJHR1kw1WiyHjtw8Os"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
